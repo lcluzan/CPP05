@@ -10,7 +10,7 @@ int main() {
     srand(time(NULL));
 
     Bureaucrat boss("The Boss", 1);
-    Bureaucrat intern("Intern", 137); // High enough to sign shrubbery, but not to execute
+    Bureaucrat intern("Intern", 140); // High enough to sign shrubbery, but not to execute
 
     ShrubberyCreationForm tree("Home");
     RobotomyRequestForm robot("Bender");
